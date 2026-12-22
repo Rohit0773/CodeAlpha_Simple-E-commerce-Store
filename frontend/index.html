@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEase | Modern Online Store</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Shop<span>Ease</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="products.html">Products</a>
+        <a href="orders.html" id="nav-orders" style="display: none;">My Orders</a>
+        <a href="cart.html" class="cart-link">Cart <span class="cart-badge" id="cart-badge">0</span></a>
+        <div class="nav-auth" id="nav-auth"></div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">New Season Collection 2026</span>
+        <h1>Discover Quality Products at Everyday Prices</h1>
+        <p>Shop curated electronics, fashion, accessories, and home essentials with fast Cash on Delivery.</p>
+        <div class="hero-actions">
+          <a href="products.html" class="btn btn-primary">Shop Now</a>
+          <a href="#categories" class="btn btn-outline" style="color: #fff; border-color: rgba(255,255,255,0.4);">Explore Categories</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=900&q=80" alt="Online Shopping Banner" />
+      </div>
+    </div>
+  </header>
+
+  <section class="section" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Shop by Category</h2>
+      </div>
+      <div class="categories-grid">
+        <a href="products.html?category=Electronics" class="category-card">
+          <div class="category-icon">&#127911;</div>
+          <h3>Electronics</h3>
+        </a>
+        <a href="products.html?category=Fashion" class="category-card">
+          <div class="category-icon">&#128085;</div>
+          <h3>Fashion</h3>
+        </a>
+        <a href="products.html?category=Accessories" class="category-card">
+          <div class="category-icon">&#128092;</div>
+          <h3>Accessories</h3>
+        </a>
+        <a href="products.html?category=Home%20%26%20Lifestyle" class="category-card">
+          <div class="category-icon">&#127968;</div>
+          <h3>Home &amp; Lifestyle</h3>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 10px;">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Featured Products</h2>
+        <a href="products.html" class="btn btn-outline btn-sm">View All</a>
+      </div>
+      <div id="featured-products" class="products-grid">
+        <p>Loading featured products...</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>ShopEase</h3>
+          <p>Your trusted destination for modern electronics, fashion, accessories, and home essentials.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="cart.html">Cart</a>
+          <a href="orders.html">My Orders</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>Email: support@shopease.local</p>
+          <p>Phone: +1 (555) 234-5678</p>
+          <p>Payment: Cash on Delivery</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 ShopEase. Built for CodeAlpha Full Stack Development Internship.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

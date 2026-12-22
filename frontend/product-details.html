@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details | ShopEase</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Shop<span>Ease</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="orders.html" id="nav-orders" style="display: none;">My Orders</a>
+        <a href="cart.html" class="cart-link">Cart <span class="cart-badge" id="cart-badge">0</span></a>
+        <div class="nav-auth" id="nav-auth"></div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="section">
+    <div class="container">
+      <a href="products.html" class="btn btn-outline btn-sm" style="margin-bottom: 20px;">&larr; Back to Products</a>
+      <div id="product-details-container">
+        <p>Loading product details...</p>
+      </div>
+
+      <section class="section" style="padding-bottom: 0;">
+        <div class="section-header">
+          <h2 class="section-title">Related Products</h2>
+        </div>
+        <div id="related-products" class="products-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        &copy; 2026 ShopEase. Built for CodeAlpha Full Stack Development Internship.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/product-details.js"></script>
+</body>
+</html>
